@@ -1,8 +1,8 @@
 # 👋 Hello, I'm Ahmad Fareed
 
-**Full-Stack Developer | Web & Mobile Applications | AI/ML Engineer**
+**Full-Stack Developer | MERN | MEAN | PERN | PEAN Stack Expert**
 
-Welcome to my GitHub profile! I'm a passionate full-stack developer with extensive expertise in building scalable web applications, mobile solutions, and intelligent AI/ML systems. With a strong foundation in modern JavaScript frameworks, Python, and cloud technologies, I create efficient, user-centric digital experiences with advanced animation and 3D visualization capabilities.
+Welcome to my GitHub profile! I'm a passionate full-stack developer specializing in modern JavaScript stacks (MERN, MEAN, PERN, PEAN) with master-level backend expertise. I build scalable web applications, mobile solutions, and create efficient, user-centric digital experiences with advanced animations.
 
 ---
 
@@ -11,23 +11,26 @@ Welcome to my GitHub profile! I'm a passionate full-stack developer with extensi
 ### **Frontend Development**
 - ⚛️ **React** | React Hooks | Context API
 - 🔄 **Next.js** | Server-Side Rendering (SSR)
-- 🅰️ **Angular** | RxJS | TypeScript
+- 🅰️ **Angular** | RxJS | TypeScript (Advanced)
 - 💚 **Vue.js** | **Nuxt.js** | Universal SSR
 - 🎨 **Styling**: Tailwind CSS | CSS3
-- ✨ **Animations**: GSAP | **Framer Motion** | Three.js
-- 🎭 **3D Graphics**: **Three.js** | WebGL | 3D Models
+- ✨ **Animations**: GSAP | **Framer Motion** | Three.js (Basic)
+- 🎭 **3D Graphics**: **Three.js** (Basic Level) | WebGL
 
-### **Mobile Development**
+### **Mobile & Desktop Development**
 - 📱 **React-Native** | Cross-platform apps
 - 🖥️ **Electron** | Desktop applications
+- 🤖 **Gen AI Integration** | Professional AI integration in web & mobile apps
 
-### **Backend Development**
+### **Backend Development** (Master Level)
 - 🟢 **Node.js** | Express.js
-- 🏗️ **REST APIs** | GraphQL
+- 🏗️ **REST APIs** (Expert)
 - 🗄️ **Databases**: MongoDB | SQL
 - 🛠️ **ORMs & ODMs**: Prisma | Mongoose
-- 🐘 **PHP** | Server-side rendering
 - ☁️ **Cloud & Backend**: Supabase
+- 🔐 **Authentication**: High-end authentication systems
+- 📘 **TypeScript** (Advanced)
+- 🐘 **PHP** | Laravel (Basic)
 
 ### **Artificial Intelligence & Machine Learning**
 - 🐍 **Python** | Data Science | Scientific Computing
@@ -37,12 +40,18 @@ Welcome to my GitHub profile! I'm a passionate full-stack developer with extensi
 - 📈 **Data Analysis**: Pandas | NumPy | Matplotlib
 - 🧠 **AI Model Training** | Data Preprocessing | Model Evaluation
 
+### **Full-Stack Specializations**
+- 🔥 **MERN Stack**: MongoDB, Express.js, React, Node.js
+- 🅰️ **MEAN Stack**: MongoDB, Express.js, Angular, Node.js
+- 🐘 **PERN Stack**: PostgreSQL, Express.js, React, Node.js
+- 🟢 **PEAN Stack**: PostgreSQL, Express.js, Angular, Node.js
+
 ---
 
 ## 📊 GitHub Overview
 
-- **Total Repositories**: 36
-- **Contributions**: 121 in the last year
+- **Total Repositories**: 68
+- **Contributions**: 370+ overall
 - **Followers**: 2
 - **Focus**: Full-stack web applications, responsive design, modern frameworks
 
@@ -98,19 +107,19 @@ A fully responsive e-commerce platform with modern UI/UX design, interactive ani
 
 ---
 
-### 4. **3D Interactive Web Experience**
+### 4. **3D Interactive Web Experience (Basic Level)**
 ![Languages: JavaScript, Three.js](https://img.shields.io/badge/Tech-JavaScript%20|%20Three.js%20|%20WebGL-green?style=for-the-badge)
 
-Immersive 3D graphics and animations using Three.js and WebGL for cutting-edge visual experiences.
+Basic 3D graphics and animations using Three.js and WebGL.
 
 **Key Features:**
-- 🎭 3D Model Rendering
-- 💫 Advanced WebGL Shaders
-- 🎪 Interactive 3D Scenes
+- 🎭 3D Model Rendering (Basic)
+- 💫 WebGL Shaders (Basic)
+- 🎪 Interactive 3D Scenes (Basic)
 - 📐 Geometric Animations
 - 🌐 Real-time Graphics
 
-**Tech Stack**: Three.js, WebGL, JavaScript, Framer Motion
+**Tech Stack**: Three.js (Basic), WebGL, JavaScript, Framer Motion
 
 ---
 
@@ -160,11 +169,14 @@ High-performance static websites with dynamic capabilities using Nuxt.js and PHP
 
 ## 💡 What I Do
 
-✅ **Build responsive web applications** from concept to production  
-✅ **Design scalable backend systems** with Node.js and databases  
-✅ **Develop mobile-first interfaces** with React and modern frameworks  
-✅ **Create intelligent solutions** with Python and AI integration  
-✅ **Implement real-time features** and interactive experiences  
+✅ **Build full-stack applications** with MERN, MEAN, PERN, PEAN stacks  
+✅ **Design scalable backend systems** with Node.js (Master Level)  
+✅ **Implement high-end authentication systems** with advanced security  
+✅ **Develop REST APIs** with best practices and optimization  
+✅ **Create responsive frontends** with React, Next.js, Angular, Vue.js  
+✅ **Build mobile apps** with React Native  
+✅ **Integrate Gen AI** professionally into web and mobile applications  
+✅ **Develop AI/ML solutions** with Python and modern frameworks  
 ✅ **Optimize performance** and ensure code quality  
 
 ---
@@ -181,7 +193,8 @@ High-performance static websites with dynamic capabilities using Nuxt.js and PHP
 
 ## 📈 Development Activity
 
-- **Recent Contributions**: 16 commits in 10 repositories (January 2026)
+- **Total Repositories**: 68
+- **Overall Contributions**: 370+
 - **Consistent Learner**: Regular updates and new projects
 - **Full-Stack Focus**: Diverse project portfolio showcasing versatility
 
@@ -190,10 +203,11 @@ High-performance static websites with dynamic capabilities using Nuxt.js and PHP
 ## 🛠️ Development Tools & Environments
 
 - 💻 **Version Control**: Git & GitHub
-- 🎨 **Design Tools**: Figma, Adobe Creative Suite
-- 🔧 **IDEs**: VS Code, Visual Studio, PyCharm
+- 🎨 **Design Tools**: Figma (Intermediate) | Adobe Creative Suite
+- 🔧 **IDE**: VS Code
+- 🤖 **AI Development Tools**: Kiro | Trae | Cursor | Qoder | Antigravity
 - 📦 **Package Managers**: npm, yarn, pip
-- 🚀 **Deployment**: Vercel, Netlify, Firebase, Supabase, **Hostinger**
+- 🚀 **Deployment**: Vercel | Hostinger | Netlify | Firebase | Supabase
 - 📓 **Notebooks**: Jupyter Notebook, Google Colab
 - 🧪 **Testing**: Jest, React Testing Library, pytest
 - 🤖 **ML/AI Tools**: Scikit-learn, TensorFlow, PyTorch, Pandas
@@ -202,14 +216,14 @@ High-performance static websites with dynamic capabilities using Nuxt.js and PHP
 
 ## 🌱 Currently Learning & Exploring
 
-- 🔐 Advanced security practices in full-stack development
+- 🔐 Advanced security practices and authentication patterns
 - 📊 Data visualization with D3.js & Plotly
-- 🎮 Advanced WebGL and 3D graphics with Three.js
+- 🎮 WebGL and 3D graphics with Three.js (Basic Level)
 - ☁️ Cloud architecture with AWS/GCP
 - 🤖 Advanced AI/ML implementations with Deep Learning
 - 🧠 Natural Language Processing (NLP)
 - 📈 Computer Vision with Python
-- 🏗️ Microservices architecture
+- 🏗️ Microservices architecture with Node.js
 
 ---
 
@@ -229,7 +243,7 @@ I'm always open to discussing new projects, creative ideas, or opportunities to 
 | Complete MERN Dashboard | React, Node, MongoDB, Tailwind | Full-stack admin system | ✅ Active |
 | AI/ML Model Training | Python, Jupyter, TensorFlow | Machine learning projects | ✅ Active |
 | Ecommerce Website | HTML, CSS, JS, GSAP, Framer Motion | Responsive online shop | ✅ Active |
-| 3D Interactive Web | Three.js, WebGL, JavaScript | 3D visualizations | ✅ Active |
+| 3D Interactive Web | Three.js (Basic), WebGL, JavaScript | 3D visualizations (Basic) | ✅ Active |
 | Portfolio Websites | Nuxt.js, HTML, CSS, GSAP, Hostinger | Professional portfolios | ✅ Active |
 | Admin Dashboard | CSS, JavaScript, Framer Motion | UI/UX dashboard | ✅ Active |
 | Static Sites | Nuxt.js, PHP, Hostinger | High-performance sites | ✅ Active |
@@ -238,21 +252,24 @@ I'm always open to discussing new projects, creative ideas, or opportunities to 
 
 ## 🎓 Professional Summary
 
-As a full-stack developer and AI/ML engineer, I combine creativity with technical expertise to build solutions that are not only functional but also visually stunning and intelligent. My experience spans the entire development spectrum—from pixel-perfect frontends with advanced animations (GSAP, Framer Motion, Three.js) to robust backend systems and cutting-edge machine learning models trained with Python and Jupyter Notebooks.
+As a full-stack developer specializing in MERN, MEAN, PERN, and PEAN stacks, I bring master-level backend expertise combined with advanced frontend skills. My experience spans the entire development spectrum—from pixel-perfect frontends with modern animations (GSAP, Framer Motion, basic Three.js) to robust, scalable backend systems with high-end authentication.
 
 I specialize in:
-- **Modern Web Development**: React, Next.js, Nuxt.js, Vue.js with responsive design
-- **Animation & 3D Graphics**: GSAP, Framer Motion, Three.js for immersive experiences
-- **AI/ML Engineering**: Data science, model training, and intelligent automation using Python
-- **Full-Stack Solutions**: From frontend to backend, databases to deployment on Hostinger
-- **Static Site Generation**: High-performance websites with Nuxt.js and PHP
+- **Full-Stack Development**: MERN, MEAN, PERN, PEAN stacks with production-ready applications
+- **Backend Mastery**: Node.js, Express.js, REST APIs, advanced authentication systems
+- **Modern Frontend**: React, Next.js, Angular (Advanced TypeScript), Vue.js, Nuxt.js
+- **Gen AI Integration**: Professional integration of generative AI in web and mobile applications
+- **Advanced TypeScript**: Type-safe applications with best practices
+- **Mobile Development**: React Native for cross-platform solutions
+- **AI/ML Engineering**: Python, data science, and intelligent automation
+- **Animation & 3D**: GSAP, Framer Motion, Three.js (basic level)
 
-I'm committed to staying current with industry trends and best practices while delivering projects that exceed expectations.
+I'm committed to building secure, scalable, and performant applications while staying current with industry best practices.
 
 ---
 
 **Last Updated**: January 2026  
-**Total Repositories**: 36 | **Active Contributions**: 121+ | **Focus**: Full-Stack Excellence + AI/ML Innovation
+**Total Repositories**: 68 | **Active Contributions**: 370+ | **Focus**: Full-Stack MERN/MEAN/PERN/PEAN + Backend Mastery
 
 ---
 
